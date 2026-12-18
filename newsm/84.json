@@ -9,9 +9,9 @@
   "img_if": false,
   "WebUrl": "https://google.com",
   "imageUrl": "https://pimg.mk.co.kr/news/cms/202510/15/news-p.v1.20251015.301ad5e8b53541da8c0e957a44e03369_R.jpeg",
-  "notify_tf": false,
+  "notify_tf": true,
   "notify_title": "공지사항:",
-  "notify_content": "공지 드립니다.\n현재 오류가 발생하여 수정중 입니다.\n빠른 시간내로 앱을 업데이트 할테니 조금만 기다려 주세요.\n\n감사합니다.",
+  "notify_content": "비로그인 상태에서 가끔 재생 끊김 다운로드 안되는 문제가 곧 수정되여 업데이트 됩니다. 로그인 유저에게는 해당사항이 없습니다.\n비로그인과 로그인은 전혀 다른 경로를 사용합니다. 비로그인은 속도가 빠른 대신 불안정할수 있고, 로그인은 덜 빠른 대신 안정적입니다.",
   "notify_button1": "닫기",
   "notify_button2": "",
   "notify_url": "https://m.naver.com"
