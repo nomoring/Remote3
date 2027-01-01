@@ -1,6 +1,6 @@
 {
-  "version_code": 2,
-  "redirect_mode": true,
+  "version_code": 125,
+  "redirect_mode": false,
   "new_package": "io.adfree.town",
   "check_main": false,
   "remote_ads": false,
